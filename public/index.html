@@ -56,6 +56,7 @@
       </a>
       <nav class="nav__links" aria-label="Main">
         <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#rates" data-i18n="nav.rates">Rates</a>
         <a href="#work" data-i18n="nav.work">Work</a>
         <a href="#why" data-i18n="nav.why">Why us</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
@@ -132,7 +133,48 @@
       </div>
     </section>
 
-    <section class="section section--alt" id="work">
+    <section class="section section--alt" id="rates">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="rates.eyebrow">Price list</p>
+        <h2 data-i18n="rates.title">Rates</h2>
+        <p class="section__lead" data-i18n="rates.lead">Approximate rates for common jobs. The final rate is confirmed after seeing the site.</p>
+        <div class="rates">
+          <div class="rate-card">
+            <h3 data-i18n="r.wiring">House wiring</h3>
+            <table>
+              <thead><tr><th data-i18n="r.work">Work</th><th data-i18n="r.unit">Unit</th><th data-i18n="r.rate">Rate (₹)</th></tr></thead>
+              <tbody>
+                <tr><td data-i18n="r.w1">Point wiring (light / fan / 5A)</td><td data-i18n="r.perPoint">per point</td><td>150 – 250</td></tr>
+                <tr><td data-i18n="r.w2">6A switch point</td><td data-i18n="r.perPoint">per point</td><td>200 – 300</td></tr>
+                <tr><td data-i18n="r.w3">16A power point</td><td data-i18n="r.perPoint">per point</td><td>250 – 400</td></tr>
+                <tr><td data-i18n="r.w4">Fan point</td><td data-i18n="r.perPoint">per point</td><td>250 – 400</td></tr>
+                <tr><td data-i18n="r.w5">AC point (20A)</td><td data-i18n="r.perPoint">per point</td><td>400 – 700</td></tr>
+                <tr><td data-i18n="r.w6">MCB box fitting</td><td data-i18n="r.perBox">per box</td><td>500 – 1000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="rate-card">
+            <h3 data-i18n="r.service">Repairs &amp; fitting</h3>
+            <table>
+              <thead><tr><th data-i18n="r.work">Work</th><th data-i18n="r.rate">Rate (₹)</th></tr></thead>
+              <tbody>
+                <tr><td data-i18n="r.s1">Service / visit charge</td><td>200</td></tr>
+                <tr><td data-i18n="r.s2">Isolator replacement</td><td>300</td></tr>
+                <tr><td data-i18n="r.s3">MCB replacement</td><td>200</td></tr>
+                <tr><td data-i18n="r.s4">3-module board replacement</td><td>300</td></tr>
+                <tr><td data-i18n="r.s5">Tube light replacement</td><td>100</td></tr>
+                <tr><td data-i18n="r.s6">Ceiling fan installation</td><td>150</td></tr>
+                <tr><td data-i18n="r.s7">Meter installation</td><td>300</td></tr>
+                <tr><td data-i18n="r.s8">Bulb holder fitting</td><td>50</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="rates__note" data-i18n="rates.note">Rates may vary with the type of work, material and distance. Call for an exact quote.</p>
+      </div>
+    </section>
+
+    <section class="section" id="work">
       <div class="wrap">
         <p class="eyebrow" data-i18n="work.eyebrow">Recent projects</p>
         <h2 data-i18n="work.title">Our work</h2>
@@ -179,7 +221,7 @@
       </div>
     </section>
 
-    <section class="section" id="why">
+    <section class="section section--alt" id="why">
       <div class="wrap">
         <p class="eyebrow" data-i18n="why.eyebrow">Why choose me</p>
         <h2 data-i18n="why.title">Neat work. Safe work.</h2>

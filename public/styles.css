@@ -294,3 +294,29 @@ html[lang="mr"] .eyebrow { letter-spacing: .04em; }
 @media (max-width: 380px) {
   .nav__call { display: none; }
 }
+
+/* Rates */
+.rates { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1rem; }
+.rate-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1.4rem 1.4rem .6rem; overflow-x: auto;
+}
+.rate-card h3 { margin-bottom: .9rem; color: var(--warm); }
+.rate-card table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.rate-card th {
+  text-align: left; font-weight: 600; color: var(--muted);
+  font-size: .78rem; text-transform: uppercase; letter-spacing: .08em;
+  padding: 0 .5rem .6rem 0; border-bottom: 1px solid var(--line);
+}
+.rate-card td { padding: .7rem .5rem .7rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.rate-card tr:last-child td { border-bottom: 0; }
+.rate-card td:last-child, .rate-card th:last-child { text-align: right; padding-right: 0; white-space: nowrap; }
+.rate-card td:last-child { font-family: var(--display); font-weight: 700; color: var(--text); }
+.rate-card td:nth-child(2):not(:last-child) { color: var(--muted); white-space: nowrap; font-size: .88rem; }
+.rates__note { color: var(--muted); font-size: .9rem; margin-top: 1rem; }
+html[lang="mr"] .rate-card th { text-transform: none; letter-spacing: 0; font-size: .85rem; }
+@media (max-width: 760px) {
+  .rates { grid-template-columns: 1fr; }
+  .rate-card { padding: 1.1rem 1rem .4rem; }
+  .rate-card table { font-size: .9rem; }
+}

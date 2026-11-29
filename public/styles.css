@@ -250,3 +250,47 @@ p { margin: 0; }
   .hero__lines span { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* Marathi */
+html[lang="mr"] body { font-family: "Noto Sans Devanagari", var(--font); }
+html[lang="mr"] h1, html[lang="mr"] h2, html[lang="mr"] h3,
+html[lang="mr"] .brand, html[lang="mr"] .contact__name,
+html[lang="mr"] .hero__facts strong { font-family: "Noto Sans Devanagari", var(--display); }
+html[lang="mr"] h1, html[lang="mr"] h2 { line-height: 1.3; }
+html[lang="mr"] .eyebrow { letter-spacing: .04em; }
+
+/* Language toggle */
+.lang {
+  margin-left: .25rem;
+  padding: .45rem .85rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,.04);
+  color: var(--text);
+  font: 600 .88rem/1 "Noto Sans Devanagari", var(--font);
+  cursor: pointer;
+}
+.lang:hover { border-color: var(--warm); color: var(--warm); }
+
+/* Address + map */
+.address { display: flex; gap: .8rem; align-items: flex-start; }
+.address svg { width: 22px; height: 22px; fill: var(--warm); flex: none; margin-top: .2rem; }
+.address__label { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.address__text { font-weight: 600; margin: .2rem 0 .4rem; }
+.address__link { color: var(--warm); text-decoration: none; font-size: .92rem; }
+.address__link:hover { text-decoration: underline; }
+.map { grid-column: 1 / -1; }
+.map iframe {
+  width: 100%; height: 320px; border: 1px solid var(--line); border-radius: var(--radius);
+  display: block; filter: grayscale(.3) contrast(1.05);
+}
+
+@media (max-width: 760px) {
+  .lang { margin-left: auto; }
+  .nav .btn--sm.nav__call { margin-left: 0; }
+  .brand span { font-size: .95rem; }
+  .map iframe { height: 260px; }
+}
+@media (max-width: 380px) {
+  .nav__call { display: none; }
+}

@@ -23,7 +23,8 @@ npx wrangler deploy
 ```
 `wrangler deploy` runs `scripts/build-worker.mjs`, which bundles everything in `public/`
 into one Worker (`dist/`, git-ignored). Live at
-https://vaibhav-ragube-electrician.varadmodhekar101.workers.dev
+https://vaibhavragube.lexauraa.in (custom domain, set in `wrangler.jsonc` → `routes`)
+and https://vaibhav-ragube-electrician.varadmodhekar101.workers.dev
 
 ## Editing
 - Phone / WhatsApp number: search for `919604155196` in `public/index.html`.

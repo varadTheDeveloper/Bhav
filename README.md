@@ -16,12 +16,14 @@ Open http://localhost:8080
 3. Framework preset: **None**. Build command: *(leave empty)*. Build output directory: **`public`**.
 4. Save and Deploy. You get a `*.pages.dev` URL; add a custom domain under the project's *Custom domains* tab.
 
-**Option B — Wrangler CLI (Workers static assets)**
+**Option B — Wrangler CLI (current live deployment)**
 ```
-npx wrangler login
+npx wrangler login      # or set CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID
 npx wrangler deploy
 ```
-Uses `wrangler.jsonc`, which serves the `public/` folder.
+`wrangler deploy` runs `scripts/build-worker.mjs`, which bundles everything in `public/`
+into one Worker (`dist/`, git-ignored). Live at
+https://vaibhav-ragube-electrician.varadmodhekar101.workers.dev
 
 ## Editing
 - Phone / WhatsApp number: search for `919604155196` in `public/index.html`.

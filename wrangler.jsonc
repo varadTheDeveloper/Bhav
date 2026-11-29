@@ -1,5 +1,8 @@
 {
+  // Run `node scripts/build-worker.mjs` first; it bundles public/ into dist/.
   "name": "vaibhav-ragube-electrician",
+  "main": "dist/index.js",
   "compatibility_date": "2026-11-01",
-  "assets": { "directory": "./public" }
+  "rules": [{ "type": "Data", "globs": ["**/*.bin"], "fallthrough": false }],
+  "build": { "command": "node scripts/build-worker.mjs" }
 }
